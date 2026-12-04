@@ -1,0 +1,1 @@
+Net ninja react native fundamentals course. In this course I reinforced my knowledge about file-base navigation, themed UI components, Tabs navigation, safe area view, using a backend as a service, Login & register, protecting routes, database setup, real-time data, flatLists, dynamic routes and much more.
