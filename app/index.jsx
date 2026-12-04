@@ -17,8 +17,8 @@ const Home = () => {
         <Text>Hello, this is a Card</Text>
       </View>
     
-      <Link href="/about" style={styles.Link}> About page </Link>
-      <Link href="/contact" style={styles.Link}> Contact page </Link>
+      <Link href="/about" style={styles.link}> About page </Link>
+      <Link href="/contact" style={styles.link}> Contact page </Link>
     </View>
   )
 }
